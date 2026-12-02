@@ -53,17 +53,18 @@ npm run dev        # → http://localhost:4321
 
 ### Scripts
 
-| Script            | Does                                                |
-| ----------------- | --------------------------------------------------- |
-| `npm run dev`     | Start the dev server                                |
-| `npm run build`   | Build the static site to `dist/`                    |
-| `npm run preview` | Preview the production build                        |
-| `npm run check`   | Type-check with `astro check`                       |
-| `npm test`        | Run the Vitest suite (board data, layout, Poncho)   |
-| `npm run lint`    | Lint with ESLint (`lint:fix` to autofix)            |
-| `npm run format`  | Format with Prettier (`format:check` to verify)     |
-| `npm run pdf`     | Rebuild the résumé PDFs in `public/` (needs Chrome) |
-| `npm run og`      | Rebuild the Open Graph share cards in `public/`     |
+| Script                  | Does                                                                          |
+| ----------------------- | ----------------------------------------------------------------------------- |
+| `npm run dev`           | Start the dev server                                                          |
+| `npm run dev:tailscale` | Dev server reachable over Tailscale (prints the `http://<machine>:4321/` URL) |
+| `npm run build`         | Build the static site to `dist/`                                              |
+| `npm run preview`       | Preview the production build                                                  |
+| `npm run check`         | Type-check with `astro check`                                                 |
+| `npm test`              | Run the Vitest suite (board data, layout, Poncho)                             |
+| `npm run lint`          | Lint with ESLint (`lint:fix` to autofix)                                      |
+| `npm run format`        | Format with Prettier (`format:check` to verify)                               |
+| `npm run pdf`           | Rebuild the résumé PDFs in `public/` (needs Chrome)                           |
+| `npm run og`            | Rebuild the Open Graph share cards in `public/`                               |
 
 ## Project structure
 
