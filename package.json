@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
+    "dev:tailscale": "DEV_TAILSCALE=1 astro dev --host --allowed-hosts coolify,.ts.net",
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
